@@ -16,7 +16,7 @@
         <h1>quicklist</h1>
     </header>
 
-    <div class="hero">
+    <main class="hero">
         <div class="init">
             <a href="#">
                 <img src="assets/icons/arrow.svg" alt="Seta">
@@ -27,16 +27,80 @@
             </h1>
         </div>
 
-        <div class="add flex">
+        <form class="add flex">
             <input type="text" id="adding" placeholder="Adicione um novo item">
             <button>
                 <label for="adding" id="adding">Adicionar item</label>
             </button>
-        </div>
+        </form>
 
-        <div class="list">
+        <section class="list">
+            <ul>
+                <li>
+                    <div class="itens">
+                        <input type="checkbox" name="item-1" id="item-1">
+                        <label for="item-1">Pão de forma</label>
+                    </div>
+                    <div class="trash">
+                        <input type="button" name="trashing" id="trashing">
+                        <label for="trashing">
+                            <img src="assets/icons/trash.svg" alt="ícone de lixeira">
+                        </label>
+                    </div>
+                </li>
+                <li>
+                    <div class="itens">
+                        <input type="checkbox" name="item-2" id="item-2">
+                        <label for="item-2">Café preto</label>
+                    </div>
+                    <div class="trash">
+                        <input type="button" name="trashing-2" id="trashing-2">
+                        <label for="trashing-2">
+                            <img src="assets/icons/trash.svg" alt="ícone de lixeira">
+                        </label>
+                    </div>
+                </li>
+                <li>
+                    <div class="itens">
+                        <input type="checkbox" name="item-3" id="item-3">
+                        <label for="item-3">Suco de laranja</label>
+                    </div>
+                    <div class="trash">
+                        <input type="button" name="trashing-3" id="trashing-3">
+                        <label for="trashing-3">
+                            <img src="assets/icons/trash.svg" alt="ícone de lixeira">
+                        </label>
+                    </div>
+                </li>
+                <li>
+                    <div class="itens">
+                        <input type="checkbox" name="item-4" id="item-5">
+                        <label for="item-4">Bolacha</label>
+                    </div>
+                    <div class="trash">
+                        <input type="button" name="trashing-4" id="trashing-4">
+                        <label for="trashing-4">
+                            <img src="assets/icons/trash.svg" alt="ícone de lixeira">
+                        </label>
+                    </div>
+                </li>
+            </ul>
+        </section>
 
-        </div>
-    </div>
+        <footer class="">
+            <div id="remove flex">
+                <img src="assets/icons/danger.svg" alt="ícone de danger">
+                <span>
+                    O item foi remivido da lista
+                </span>
+            </div>
+            <div class="remove">
+                <input type="button" name="delete" id="delete">
+                <label for="delete">
+                    <img src="assets/icons/x.svg" alt="ícone de 'X">
+                </label>
+            </div>
+        </footer>
+    </main>
 </body>
 </html>

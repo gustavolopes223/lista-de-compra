@@ -8,7 +8,7 @@
     /*Fonts*/
     --font: "Inter", sans-serif;
     --title: 900 1.5rem/140% var(--font);
-    --label: 700 1rem/120% var(--font);
+    --label: 500 1rem/120% var(--font);
     --paragraph: 500 1rem/120% var(--font);
     --link: 500 0.875rem/100% var(--font);
 
@@ -29,6 +29,7 @@
     --border-hover: #b9c2d0;
 }
 html {
+    background-color: var(--background-primary);
     font: var(--font);    
     zoom: 0.5;       
 }
@@ -40,4 +41,8 @@ html {
 
 .grid {
     display: grid;
+}
+
+.show-danger {
+    display: flex;
 }
