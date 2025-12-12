@@ -47,6 +47,9 @@
         }
 
         & button {
+            display: flex;
+            justify-content: center;
+            align-items: center;
             width: 10rem;
             max-width: 100%;
             border-radius: 0.6rem;

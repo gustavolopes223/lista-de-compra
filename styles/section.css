@@ -55,7 +55,7 @@
                 
                 & input {
                     position: absolute;
-                    all: inherit;  
+                      
                 }
             }
         }
@@ -97,3 +97,18 @@ footer {
     }
 }
 
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+
+    & input {
+        all: unset;
+        padding: .4rem;
+        border: 1px solid var(--border-primary);
+        border-radius: 0.375rem;
+
+    }
+} 
+
+            

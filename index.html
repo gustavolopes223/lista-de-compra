@@ -29,15 +29,14 @@
 
         <form class="add flex">
             <input type="text" id="adding" placeholder="Adicione um novo item">
-            <button>
-                <label for="adding" id="adding">Adicionar item</label>
-            </button>
+
+            <button type="submit">Adicionar item</button>
         </form>
 
         <section class="list">
             <ul>
                 <li>
-                    <div class="itens">
+                    <div class="itens" id="itens">
                         <input type="checkbox" name="item-1" id="item-1">
                         <label for="item-1">Pão de forma</label>
                     </div>
@@ -91,16 +90,18 @@
             <div id="remove flex">
                 <img src="assets/icons/danger.svg" alt="ícone de danger">
                 <span>
-                    O item foi remivido da lista
+                    O item foi removido da lista
                 </span>
             </div>
             <div class="remove">
                 <input type="button" name="delete" id="delete">
                 <label for="delete">
-                    <img src="assets/icons/x.svg" alt="ícone de 'X">
+                    <img src="assets/icons/x.svg" alt="ícone de 'X" class="img-delete">
                 </label>
             </div>
         </footer>
     </main>
+
+    <script src="scripts.js"></script>
 </body>
 </html>
